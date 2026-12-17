@@ -1,0 +1,1086 @@
+/* =========================================
+   ROAST & ORIGIN
+   Shared stylesheet
+========================================= */
+
+/* ---------- Design Tokens ---------- */
+
+:root {
+    --espresso: #2c1a12;
+    --espresso-dark: #21120c;
+    --coffee: #75452c;
+    --caramel: #c87d4b;
+    --caramel-light: #e4a775;
+    --cream: #f8f4ef;
+    --cream-dark: #eee3d6;
+    --paper: #fffdf9;
+    --charcoal: #2b2b2b;
+    --muted: #675b52;
+    --border: #e4d7c9;
+    --heading-font: "Playfair Display", Georgia, serif;
+    --body-font: "Inter", Arial, sans-serif;
+    --shadow: 0 8px 24px rgba(44, 26, 18, 0.08);
+    --shadow-hover: 0 16px 34px rgba(44, 26, 18, 0.16);
+}
+
+/* ---------- Base Styles ---------- */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    margin: 0;
+    background: var(--cream);
+    color: var(--charcoal);
+    font-family: var(--body-font);
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: var(--espresso);
+    font-family: var(--heading-font);
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: clamp(2.6rem, 5vw, 4.5rem);
+}
+
+h2 {
+    font-size: clamp(2rem, 3.5vw, 3rem);
+}
+
+h3 {
+    font-size: 1.55rem;
+}
+
+p {
+    margin-bottom: 1rem;
+}
+
+a {
+    color: var(--coffee);
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--espresso);
+}
+
+img {
+    max-width: 100%;
+}
+
+button,
+input,
+textarea,
+select {
+    font-family: var(--body-font);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid var(--caramel);
+    outline-offset: 3px;
+}
+
+.section-space {
+    padding: 80px 0;
+}
+
+.section-heading {
+    margin-bottom: 38px;
+}
+
+.section-heading p:not(.eyebrow) {
+    color: var(--muted);
+    margin-top: 12px;
+}
+
+.eyebrow {
+    color: var(--coffee);
+    font-family: var(--body-font);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+/* ---------- Navbar ---------- */
+
+.site-navbar {
+    background: var(--espresso);
+    padding: 15px 0;
+    box-shadow: 0 3px 14px rgba(0, 0, 0, 0.12);
+    z-index: 1030;
+}
+
+.site-navbar .navbar-brand {
+    color: var(--cream);
+    font-family: var(--heading-font);
+    font-size: 1.75rem;
+    font-weight: 700;
+    letter-spacing: -0.04em;
+    white-space: nowrap;
+}
+
+.site-navbar .navbar-brand span {
+    color: var(--caramel-light);
+}
+
+.site-navbar .nav-link {
+    color: #f1e7dc;
+    font-weight: 500;
+    font-size: 0.94rem;
+    margin-left: 12px;
+    padding: 9px 12px !important;
+    border-radius: 8px;
+    transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.site-navbar .nav-link:hover {
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.09);
+}
+
+.site-navbar .nav-link.active {
+    color: #ffffff;
+    background: var(--coffee);
+}
+
+.site-navbar .navbar-toggler {
+    border-color: rgba(255, 255, 255, 0.4);
+    border-radius: 8px;
+}
+
+/* ---------- Buttons ---------- */
+
+.btn {
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background-color 0.2s ease,
+                color 0.2s ease,
+                border-color 0.2s ease,
+                transform 0.2s ease;
+}
+
+.btn-coffee {
+    background: var(--coffee);
+    border: 1px solid var(--coffee);
+    color: #ffffff;
+    padding: 10px 20px;
+}
+
+.btn-coffee:hover,
+.btn-coffee:focus,
+.btn-coffee:active {
+    background: var(--espresso) !important;
+    border-color: var(--espresso) !important;
+    color: #ffffff !important;
+}
+
+.btn-outline-coffee {
+    background: transparent;
+    color: var(--coffee);
+    border: 1px solid var(--coffee);
+    padding: 10px 20px;
+}
+
+.btn-outline-coffee:hover {
+    background: var(--coffee);
+    color: white;
+}
+
+.btn-lg {
+    padding: 13px 26px;
+    font-size: 1rem;
+}
+
+/* ---------- Hero ---------- */
+
+.hero {
+    min-height: 560px;
+    display: flex;
+    align-items: center;
+    color: #ffffff;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(33, 18, 12, 0.93) 0%,
+            rgba(44, 26, 18, 0.78) 42%,
+            rgba(44, 26, 18, 0.25) 100%
+        ),
+        url("https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=2000&q=90")
+        center center / cover no-repeat;
+}
+
+.hero-content {
+    max-width: 690px;
+    padding: 70px 0;
+    animation: heroSlideUp 0.9s ease-out both;
+}
+
+.hero h1 {
+    color: #fff9f1;
+    font-size: clamp(3rem, 6.5vw, 6rem);
+    line-height: 1.05;
+    letter-spacing: -0.045em;
+    margin-bottom: 22px;
+}
+
+.light-eyebrow {
+    color: #f2b78b;
+}
+
+.hero-description {
+    max-width: 560px;
+    color: #f2e7dc;
+    font-size: 1.15rem;
+    line-height: 1.7;
+    margin-bottom: 28px;
+}
+
+.hero .btn-coffee {
+    background: var(--caramel);
+    border-color: var(--caramel);
+    color: var(--espresso-dark);
+}
+
+.hero .btn-coffee:hover {
+    background: var(--caramel-light) !important;
+    border-color: var(--caramel-light) !important;
+    color: var(--espresso-dark) !important;
+}
+
+.hero .btn-outline-light:hover {
+    color: var(--espresso);
+}
+
+.cta-float {
+    animation: gentleFloat 3s ease-in-out infinite;
+}
+
+/* ---------- Interior Page Banner ---------- */
+
+.page-banner {
+    padding: 68px 0;
+    background:
+        radial-gradient(
+            ellipse at top right,
+            rgba(200, 125, 75, 0.19),
+            transparent 55%
+        ),
+        var(--cream-dark);
+    border-bottom: 1px solid var(--border);
+}
+
+.page-banner h1 {
+    margin-bottom: 12px;
+}
+
+.page-banner p:not(.eyebrow) {
+    color: var(--muted);
+    font-size: 1.05rem;
+    margin-bottom: 0;
+}
+
+/* ---------- Cards ---------- */
+
+.coffee-card {
+    background: var(--paper);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: transform 0.28s ease,
+                box-shadow 0.28s ease,
+                border-color 0.28s ease;
+    animation: cardReveal 0.55s ease-out both;
+}
+
+.coffee-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-hover);
+    border-color: #d4b79d;
+}
+
+.coffee-card .card-body {
+    padding: 24px;
+}
+
+.coffee-card .card-title {
+    font-size: 1.6rem;
+    margin-top: 8px;
+    margin-bottom: 10px;
+}
+
+.coffee-card p {
+    color: var(--muted);
+}
+
+.product-image {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.home-favorites {
+    max-width: 960px;
+}
+
+.home-favorite-card .product-image {
+    height: 180px;
+}
+
+.home-favorite-card .card-body {
+    padding: 18px;
+}
+
+.home-favorite-card .card-title {
+    font-size: 1.35rem;
+}
+
+.coffee-card:hover .product-image {
+    transform: scale(1.035);
+}
+
+.coffee-card .card-body {
+    position: relative;
+    background: var(--paper);
+}
+
+.story-section {
+    background: var(--cream-dark);
+}
+
+.cafe-visit-card {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 38px 32px;
+    background: var(--paper);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    box-shadow: var(--shadow);
+}
+
+.cafe-visit-card h2 {
+    margin-bottom: 12px;
+}
+
+.cafe-visit-card > p:not(.eyebrow) {
+    color: var(--muted);
+    margin-bottom: 22px;
+}
+
+.cafe-visit-icon {
+    width: 1.1em;
+    height: 1.1em;
+    margin-right: 0.35em;
+    vertical-align: -0.15em;
+}
+
+.story-image {
+    width: 100%;
+    max-height: 470px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: var(--shadow);
+}
+
+/* ---------- Shop Tabs and Products ---------- */
+
+.shop-tabs {
+    gap: 8px;
+}
+
+.shop-tabs .nav-link {
+    color: var(--coffee);
+    background: var(--paper);
+    border: 1px solid var(--border);
+    border-radius: 50px;
+    font-weight: 600;
+    padding: 10px 18px;
+}
+
+.shop-tabs .nav-link:hover {
+    background: var(--cream-dark);
+}
+
+.shop-tabs .nav-link.active {
+    background: var(--coffee);
+    border-color: var(--coffee);
+    color: white;
+}
+
+.shop-page .tab-content > .tab-pane > .row {
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.shop-page .coffee-card .product-image {
+    height: 190px;
+}
+
+.shop-page .coffee-card .card-body {
+    padding: 18px;
+}
+
+.shop-page .coffee-card .card-title {
+    font-size: 1.4rem;
+}
+
+.shop-page .coffee-card .card-body > .btn {
+    width: 100%;
+}
+
+.roast-badge {
+    background: #ead8c5;
+    color: var(--espresso);
+    font-weight: 600;
+    font-size: 0.76rem;
+    padding: 7px 11px;
+    border-radius: 30px;
+}
+
+.coffee-card .price {
+    font-family: var(--body-font);
+    color: var(--espresso);
+    font-size: 1.35rem;
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+
+.modal-content {
+    background: var(--paper);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    color: var(--charcoal);
+}
+
+.modal-header,
+.modal-footer {
+    border-color: var(--border);
+}
+
+/* ---------- Brewing Guides ---------- */
+
+.guide-card .ratio {
+    width: 100%;
+    max-width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+    background: var(--espresso);
+}
+
+.guide-card h2 {
+    font-size: 1.8rem;
+}
+
+.brew-specs .list-group-item {
+    background: transparent;
+    color: var(--charcoal);
+    border-color: var(--border);
+    padding: 10px 0;
+    font-size: 0.9rem;
+}
+
+.accordion {
+    --bs-accordion-bg: var(--paper);
+    --bs-accordion-border-color: var(--border);
+    --bs-accordion-btn-color: var(--espresso);
+    --bs-accordion-active-color: var(--espresso);
+    --bs-accordion-active-bg: #eee0d0;
+    --bs-accordion-btn-focus-box-shadow: 0 0 0 0.2rem rgba(200, 125, 75, 0.25);
+}
+
+.accordion-item {
+    overflow: hidden;
+}
+
+.accordion-button {
+    font-family: var(--body-font);
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+.accordion-body {
+    font-size: 0.94rem;
+    line-height: 1.65;
+}
+
+.brew-steps {
+    padding-left: 20px;
+    margin-bottom: 0;
+}
+
+.brew-steps li {
+    padding-left: 3px;
+    margin-bottom: 10px;
+}
+
+.brew-steps li:last-child {
+    margin-bottom: 0;
+}
+
+.guide-card .accordion-body {
+    padding: 0.75rem;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.guide-card .brew-steps {
+    padding-left: 18px;
+}
+
+.guide-card .brew-steps li {
+    padding-left: 2px;
+    margin-bottom: 6px;
+}
+
+/* ---------- About Page ---------- */
+
+.value-number {
+    display: inline-block;
+    font-family: var(--heading-font);
+    color: var(--caramel);
+    font-size: 2.4rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.documentary-frame,
+.map-frame {
+    overflow: hidden;
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    background: var(--espresso);
+}
+
+.documentary-frame {
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.team-image {
+    height: 220px;
+    width: 100%;
+    object-fit: cover;
+    object-position: center 35%;
+}
+
+.team-card {
+    animation: teamEntrance 0.75s ease-out both;
+}
+
+.team-card .team-role {
+    color: var(--coffee);
+    font-weight: 700;
+    font-size: 0.85rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+/* ---------- Testimonials ---------- */
+
+.review-carousel {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.review-card {
+    background: var(--paper);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 36px 40px 56px;
+    text-align: center;
+    box-shadow: var(--shadow);
+}
+
+.review-stars {
+    color: var(--coffee);
+    font-size: 1.3rem;
+    letter-spacing: 0.15em;
+    margin-bottom: 12px;
+}
+
+.review-card blockquote {
+    color: var(--espresso);
+    font-family: var(--heading-font);
+    font-size: clamp(1.2rem, 2.3vw, 1.65rem);
+    line-height: 1.5;
+    margin-bottom: 16px;
+}
+
+.review-name {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin-bottom: 0;
+}
+
+.review-carousel .carousel-indicators {
+    margin-bottom: 12px;
+}
+
+.review-carousel .carousel-indicators button {
+    background-color: var(--coffee);
+    width: 24px;
+    height: 4px;
+    border: 0;
+    border-radius: 4px;
+}
+
+/* ---------- Forms and Contact ---------- */
+
+.form-label {
+    color: var(--espresso);
+    font-weight: 600;
+    font-size: 0.94rem;
+}
+
+.form-control,
+.form-select {
+    background: #ffffff;
+    border: 1px solid #d9cbbb;
+    border-radius: 8px;
+    color: var(--charcoal);
+    padding: 11px 13px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--caramel);
+    box-shadow: 0 0 0 0.2rem rgba(200, 125, 75, 0.2);
+}
+
+textarea.form-control {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.contact-card .card-body {
+    padding: 30px;
+}
+
+.contact-list .list-group-item {
+    background: var(--paper);
+    border-color: var(--border);
+    padding: 16px 24px;
+}
+
+.contact-list p {
+    margin: 5px 0 0;
+    overflow-wrap: anywhere;
+}
+
+.form-note {
+    color: var(--muted);
+    font-size: 0.83rem;
+}
+
+/* ---------- Footer ---------- */
+
+.site-footer {
+    background: var(--espresso);
+    color: #e7d9ca;
+    padding: 52px 0 20px;
+}
+
+.site-footer .footer-brand {
+    color: #fff6eb;
+    font-size: 1.9rem;
+    margin-bottom: 12px;
+}
+
+.site-footer h3 {
+    color: #fff6eb;
+    font-family: var(--body-font);
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.site-footer p {
+    font-size: 0.92rem;
+    line-height: 1.65;
+}
+
+.footer-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 7px;
+}
+
+.footer-quick-links .btn {
+    min-width: 100px;
+}
+
+.footer-links a {
+    color: #e7d9ca;
+    font-size: 0.93rem;
+}
+
+.footer-links a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.site-footer .btn-coffee {
+    background: var(--caramel);
+    border-color: var(--caramel);
+    color: var(--espresso-dark);
+}
+
+.site-footer .btn-coffee:hover {
+    background: var(--caramel-light) !important;
+    border-color: var(--caramel-light) !important;
+    color: var(--espresso-dark) !important;
+}
+
+.site-footer .input-group .form-control {
+    min-width: 0;
+    font-size: 0.9rem;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.16);
+    margin-top: 32px;
+    padding-top: 18px;
+    text-align: center;
+    color: #cbb9a7;
+    font-size: 0.82rem;
+}
+
+/* ---------- Keyframe Animations ---------- */
+
+@keyframes heroSlideUp {
+    from {
+        opacity: 0;
+        transform: translateY(28px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes gentleFloat {
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-4px);
+    }
+}
+
+@keyframes cardReveal {
+    from {
+        opacity: 0;
+        translate: 0 12px;
+    }
+
+    to {
+        opacity: 1;
+        translate: 0 0;
+    }
+}
+
+@keyframes teamEntrance {
+    from {
+        opacity: 0;
+        translate: 0 20px;
+    }
+
+    to {
+        opacity: 1;
+        translate: 0 0;
+    }
+}
+
+/* ---------- Laptop: 992px to 1399px ---------- */
+
+@media (min-width: 992px) and (max-width: 1399.98px) {
+    .map-frame {
+        max-width: 900px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+/* ---------- Tablet: Below 992px ---------- */
+
+@media (max-width: 991.98px) {
+    .section-space {
+        padding: 60px 0;
+    }
+
+    .site-navbar {
+        padding: 12px 0;
+    }
+
+    .site-navbar .navbar-collapse {
+        padding-top: 12px;
+    }
+
+    .site-navbar .nav-link {
+        margin-left: 0;
+        margin-bottom: 4px;
+    }
+
+    .hero {
+        min-height: 490px;
+        background-position: 60% center;
+    }
+
+    .hero-content {
+        padding: 55px 0;
+    }
+
+    .hero h1 {
+        font-size: clamp(3rem, 7vw, 4.8rem);
+    }
+
+    .hero-description {
+        font-size: 1.05rem;
+    }
+
+    .page-banner {
+        padding: 52px 0;
+    }
+
+    .product-image {
+        height: 210px;
+    }
+
+    .coffee-card .card-body {
+        padding: 20px;
+    }
+
+    .guide-card .ratio {
+        max-height: 340px;
+    }
+
+    .documentary-frame,
+    .map-frame {
+        max-height: 470px;
+    }
+
+    .team-image {
+        height: 210px;
+    }
+}
+
+/* ---------- Mobile: Below 768px ---------- */
+
+@media (max-width: 767.98px) {
+    body {
+        font-size: 15px;
+    }
+
+    .section-space {
+        padding: 45px 0;
+    }
+
+    .section-heading {
+        margin-bottom: 25px;
+    }
+
+    h2 {
+        font-size: 2rem;
+    }
+
+    h3 {
+        font-size: 1.35rem;
+    }
+
+    .hero {
+        min-height: 440px;
+        background:
+            linear-gradient(
+                90deg,
+                rgba(33, 18, 12, 0.91),
+                rgba(44, 26, 18, 0.56)
+            ),
+            url("https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=1200&q=85")
+            center center / cover no-repeat;
+    }
+
+    .hero h1 {
+        font-size: clamp(2.8rem, 9vw, 4rem);
+    }
+
+    .hero-description {
+        font-size: 1rem;
+        line-height: 1.6;
+    }
+
+    .hero-content {
+        padding: 45px 0;
+    }
+
+    .page-banner {
+        padding: 40px 0;
+    }
+
+    .page-banner h1 {
+        font-size: 2.6rem;
+    }
+
+    .product-image {
+        height: 220px;
+    }
+
+    .shop-tabs {
+        gap: 6px;
+    }
+
+    .shop-tabs .nav-link {
+        padding: 8px 12px;
+        font-size: 0.85rem;
+    }
+
+    .story-image {
+        max-height: 340px;
+    }
+
+    .review-card {
+        padding: 25px 20px 48px;
+    }
+
+    .documentary-frame,
+    .map-frame {
+        max-height: 320px;
+    }
+
+    .team-image {
+        height: 190px;
+    }
+
+    .cafe-visit-card {
+        padding: 28px 20px;
+    }
+
+    .contact-card .card-body {
+        padding: 22px;
+    }
+
+    .site-footer {
+        padding-top: 38px;
+    }
+}
+
+/* ---------- Small Mobile: Below 576px ---------- */
+
+@media (max-width: 575.98px) {
+    .site-navbar .navbar-brand {
+        font-size: 1.5rem;
+    }
+
+    .section-space {
+        padding: 36px 0;
+    }
+
+    .hero {
+        min-height: 400px;
+    }
+
+    .hero h1 {
+        font-size: 2.7rem;
+    }
+
+    .hero .btn-lg {
+        padding: 11px 18px;
+        font-size: 0.9rem;
+    }
+
+    .eyebrow {
+        font-size: 0.68rem;
+        letter-spacing: 0.14em;
+    }
+
+    .page-banner h1 {
+        font-size: 2.2rem;
+    }
+
+    .page-banner p:not(.eyebrow) {
+        font-size: 0.94rem;
+    }
+
+    .coffee-card {
+        border-radius: 12px;
+    }
+
+    .coffee-card .card-body {
+        padding: 18px;
+    }
+
+    .product-image {
+        height: 190px;
+    }
+
+    .coffee-card .card-title {
+        font-size: 1.4rem;
+    }
+
+    .documentary-frame,
+    .map-frame {
+        max-height: 220px;
+        border-radius: 12px;
+    }
+
+    .site-footer .input-group .btn {
+        padding-left: 10px;
+        padding-right: 10px;
+        font-size: 0.85rem;
+    }
+
+    .footer-bottom {
+        font-size: 0.75rem;
+    }
+}
+
+/* ---------- Reduced Motion Accessibility ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+    .coffee-card:hover,
+    .coffee-card:hover .product-image {
+        transform: none;
+    }
+}

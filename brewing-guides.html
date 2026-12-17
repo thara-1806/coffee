@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn how to brew coffee using V60, AeroPress and French Press methods.">
+    <title>Brew Guides | Roast & Origin</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark site-navbar sticky-top">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">Roast <span>&</span> Origin</a>
+                <button class="navbar-toggler" type="button"
+                        data-bs-toggle="collapse" data-bs-target="#mainNav"
+                        aria-controls="mainNav" aria-expanded="false"
+                        aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav ms-auto align-items-lg-center">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="brewing-guides.html">Brew Guides</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">Our Story</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Visit Us</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <div class="container text-center">
+                <p class="eyebrow">THE BREWING LIBRARY</p>
+                <h1>Learn to Brew</h1>
+                <p>Three simple methods for making specialty coffee at home.</p>
+            </div>
+        </section>
+
+        <section class="section-space">
+            <div class="container">
+                <div class="row g-4">
+
+                    <div class="col-lg-4">
+                        <article class="card coffee-card h-100 guide-card">
+                            <div class="ratio ratio-16x9">
+                                <iframe src="https://www.youtube.com/embed/XlLqJwJHjp0"
+                                        title="V60 pour-over brewing tutorial"
+                                        loading="lazy"
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                        referrerpolicy="strict-origin-when-cross-origin"
+                                        allowfullscreen></iframe>
+                            </div>
+                            <div class="card-body">
+                                <p class="eyebrow">METHOD 01</p>
+                                <h2>Pour-Over (V60)</h2>
+                                <p>A clean, bright cup with precise control over pouring.</p>
+
+                                <ul class="list-group list-group-flush brew-specs">
+                                    <li class="list-group-item"><strong>Ratio:</strong> 1:16 · 15 g coffee / 240 g water</li>
+                                    <li class="list-group-item"><strong>Grind:</strong> Medium-fine</li>
+                                    <li class="list-group-item"><strong>Water:</strong> 92–96°C</li>
+                                    <li class="list-group-item"><strong>Time:</strong> 2:30–3:30 minutes</li>
+                                </ul>
+
+                                <div class="accordion mt-4" id="v60Accordion">
+                                    <div class="accordion-item">
+                                        <h3 class="accordion-header" id="v60Heading">
+                                            <button class="accordion-button" type="button"
+                                                    data-bs-toggle="collapse" data-bs-target="#v60Steps"
+                                                    aria-expanded="true" aria-controls="v60Steps">
+                                                Brewing Steps
+                                            </button>
+                                        </h3>
+                                        <div id="v60Steps" class="accordion-collapse collapse show"
+                                             aria-labelledby="v60Heading" data-bs-parent="#v60Accordion">
+                                            <div class="accordion-body">
+                                                <ol class="brew-steps">
+                                                    <li>Place a paper filter in the dripper and rinse it with hot water. Discard the rinse water.</li>
+                                                    <li>Grind 15 g of coffee and add it to the filter.</li>
+                                                    <li>Pour about 45 g of hot water over the grounds. Wait 30–45 seconds.</li>
+                                                    <li>Pour the remaining water slowly in circles until the total reaches 240 g.</li>
+                                                    <li>Let the coffee drain, remove the dripper and serve.</li>
+                                                </ol>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-lg-4">
+                        <article class="card coffee-card h-100 guide-card">
+                            <div class="ratio ratio-16x9">
+                                <iframe src="https://www.youtube.com/embed/j6VlT_jUVPc"
+                                        title="AeroPress brewing tutorial"
+                                        loading="lazy"
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                        referrerpolicy="strict-origin-when-cross-origin"
+                                        allowfullscreen></iframe>
+                            </div>
+                            <div class="card-body">
+                                <p class="eyebrow">METHOD 02</p>
+                                <h2>AeroPress</h2>
+                                <p>A versatile, compact method for a smooth and concentrated brew.</p>
+
+                                <ul class="list-group list-group-flush brew-specs">
+                                    <li class="list-group-item"><strong>Ratio:</strong> 1:12 · 15 g coffee / 180 g water</li>
+                                    <li class="list-group-item"><strong>Grind:</strong> Medium-fine</li>
+                                    <li class="list-group-item"><strong>Water:</strong> 85–95°C</li>
+                                    <li class="list-group-item"><strong>Time:</strong> About 2 minutes</li>
+                                </ul>
+
+                                <div class="accordion mt-4" id="aeroAccordion">
+                                    <div class="accordion-item">
+                                        <h3 class="accordion-header" id="aeroHeading">
+                                            <button class="accordion-button" type="button"
+                                                    data-bs-toggle="collapse" data-bs-target="#aeroSteps"
+                                                    aria-expanded="true" aria-controls="aeroSteps">
+                                                Brewing Steps
+                                            </button>
+                                        </h3>
+                                        <div id="aeroSteps" class="accordion-collapse collapse show"
+                                             aria-labelledby="aeroHeading" data-bs-parent="#aeroAccordion">
+                                            <div class="accordion-body">
+                                                <ol class="brew-steps">
+                                                    <li>Insert a paper filter into the cap and rinse it with hot water.</li>
+                                                    <li>Attach the cap to the chamber and place it securely on a sturdy mug.</li>
+                                                    <li>Add 15 g of ground coffee and 180 g of hot water. Stir gently.</li>
+                                                    <li>Insert the plunger slightly to limit dripping. Steep for about 90 seconds.</li>
+                                                    <li>Press slowly for about 30 seconds. Stop if you feel excessive resistance.</li>
+                                                </ol>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-lg-4">
+                        <article class="card coffee-card h-100 guide-card">
+                            <div class="ratio ratio-16x9">
+                                <iframe src="https://www.youtube.com/embed/st571DYYTR8"
+                                        title="French Press brewing tutorial"
+                                        loading="lazy"
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                        referrerpolicy="strict-origin-when-cross-origin"
+                                        allowfullscreen></iframe>
+                            </div>
+                            <div class="card-body">
+                                <p class="eyebrow">METHOD 03</p>
+                                <h2>French Press</h2>
+                                <p>A full-bodied coffee with a rich texture and simple preparation.</p>
+
+                                <ul class="list-group list-group-flush brew-specs">
+                                    <li class="list-group-item"><strong>Ratio:</strong> 1:15 · 20 g coffee / 300 g water</li>
+                                    <li class="list-group-item"><strong>Grind:</strong> Medium-coarse</li>
+                                    <li class="list-group-item"><strong>Water:</strong> 93–96°C</li>
+                                    <li class="list-group-item"><strong>Time:</strong> 4–6 minutes</li>
+                                </ul>
+
+                                <div class="accordion mt-4" id="pressAccordion">
+                                    <div class="accordion-item">
+                                        <h3 class="accordion-header" id="pressHeading">
+                                            <button class="accordion-button" type="button"
+                                                    data-bs-toggle="collapse" data-bs-target="#pressSteps"
+                                                    aria-expanded="true" aria-controls="pressSteps">
+                                                Brewing Steps
+                                            </button>
+                                        </h3>
+                                        <div id="pressSteps" class="accordion-collapse collapse show"
+                                             aria-labelledby="pressHeading" data-bs-parent="#pressAccordion">
+                                            <div class="accordion-body">
+                                                <ol class="brew-steps">
+                                                    <li>Preheat the French Press with hot water, then empty it.</li>
+                                                    <li>Add 20 g of medium-coarse ground coffee.</li>
+                                                    <li>Pour in 300 g of hot water and stir gently.</li>
+                                                    <li>Cover and steep for about 4 minutes.</li>
+                                                    <li>Press the plunger down slowly and pour the coffee into cups immediately.</li>
+                                                </ol>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="story-section section-space">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">BREWING HELP</p>
+                    <h2>Frequently asked questions</h2>
+                </div>
+
+                <div class="accordion" id="brewFAQ">
+                    <div class="accordion-item">
+                        <h3 class="accordion-header" id="faqOneHeading">
+                            <button class="accordion-button" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#faqOne"
+                                    aria-expanded="true" aria-controls="faqOne">
+                                Why does my coffee taste bitter?
+                            </button>
+                        </h3>
+                        <div id="faqOne" class="accordion-collapse collapse show"
+                             aria-labelledby="faqOneHeading" data-bs-parent="#brewFAQ">
+                            <div class="accordion-body">
+                                Your coffee may be extracting too much. Try a slightly coarser
+                                grind, shorter brew time or a lower water temperature.
+                                Darker roasts can also taste naturally more bitter.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header" id="faqTwoHeading">
+                            <button class="accordion-button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#faqTwo"
+                                    aria-expanded="false" aria-controls="faqTwo">
+                                How should I store coffee beans?
+                            </button>
+                        </h3>
+                        <div id="faqTwo" class="accordion-collapse collapse"
+                             aria-labelledby="faqTwoHeading" data-bs-parent="#brewFAQ">
+                            <div class="accordion-body">
+                                Keep beans in an airtight container away from heat, light
+                                and moisture. Grind only what you need just before brewing.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header" id="faqThreeHeading">
+                            <button class="accordion-button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#faqThree"
+                                    aria-expanded="false" aria-controls="faqThree">
+                                What does a 1:16 brew ratio mean?
+                            </button>
+                        </h3>
+                        <div id="faqThree" class="accordion-collapse collapse"
+                             aria-labelledby="faqThreeHeading" data-bs-parent="#brewFAQ">
+                            <div class="accordion-body">
+                                It means one part coffee to sixteen parts water by weight.
+                                For example, 15 g of coffee needs 240 g of water.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="story-section section-space cafe-visit-section">
+            <div class="container">
+                <div class="cafe-visit-card text-center">
+                    <p class="eyebrow">VISIT OUR CAFÉ</p>
+                    <h2>Want to taste in person?</h2>
+                    <p>Find us in Indiranagar, Bengaluru.</p>
+                    <a class="btn btn-coffee"
+                       href="https://www.google.com/maps/search/?api=1&amp;query=The+Kind+Roastery+and+Brew+Room+Indiranagar"
+                       target="_blank" rel="noopener noreferrer">
+                        <svg class="cafe-visit-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none">
+                            <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"
+                                  stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                                  stroke-linejoin="round"></path>
+                            <circle cx="12" cy="10" r="2.5" stroke="currentColor"
+                                    stroke-width="1.8"></circle>
+                        </svg>
+                        Find our café
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-5">
+                    <h2 class="footer-brand">Roast & Origin</h2>
+                    <p>Specialty coffee, thoughtful sourcing and better brewing rituals.</p>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h3>Social</h3>
+                    <ul class="footer-links">
+                        <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+                        <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-5">
+                    <h3>Newsletter</h3>
+                    <p>Request coffee news and new roast updates.</p>
+                    <form action="mailto:hello@roastandorigin.example" method="post" enctype="text/plain">
+                        <label class="visually-hidden" for="newsletterBrew">Email address</label>
+                        <div class="input-group">
+                            <input class="form-control" id="newsletterBrew" name="Email" type="email" placeholder="Your email" required>
+                            <button class="btn btn-coffee" type="submit">Subscribe</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">© 2026 Roast & Origin. All rights reserved.</div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
